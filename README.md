@@ -26,7 +26,7 @@ Each template includes checkout, upsell(s), and receipt pages.
 
 ```bash
 git clone https://github.com/NextCommerceCo/campaign-cart-starter-templates-v3.git
-cd campaign-cart-starter-templates-v3/campaign-kit-templates-v3
+cd campaign-cart-starter-templates-v3
 npm install
 npm run dev
 ```

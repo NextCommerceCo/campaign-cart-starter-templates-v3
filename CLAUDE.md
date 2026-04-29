@@ -9,7 +9,7 @@ Active 0.4.x templates live in the separate `campaign-cart-starter-templates` re
 
 ## Repo Structure
 ```
-campaign-kit-templates-v3/
+/
 ├── _data/
 │   └── campaigns.json
 ├── src/
